@@ -1,8 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  experimental: {
-    optimizePackageImports: ['lucide-react', 'framer-motion']
+  // The portfolio is a single static page in public/home.html, served at the root.
+  async rewrites() {
+    return {
+      beforeFiles: [{ source: '/', destination: '/home.html' }]
+    };
   }
 };
 

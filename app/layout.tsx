@@ -1,8 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter } from 'next/font/google';
 import './globals.css';
-
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://syed-anik-hr-portfolio.vercel.app'),
@@ -12,7 +9,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Syed Aktaruzzaman Anik' }],
   openGraph: {
     title: 'Syed Aktaruzzaman Anik | Senior Executive, Human Resources',
-    description: 'Performance management, recruitment and HR operations for a 60+ employee software company in Dhaka.',
+    description: 'HR operations, performance management, recruitment and Labour Act compliance.',
     type: 'profile',
     locale: 'en_US',
     images: ['/syed-aktaruzzaman-anik.jpeg']
@@ -22,10 +19,10 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#070412',
+  themeColor: '#05070D',
   colorScheme: 'dark'
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className={inter.variable}><body>{children}</body></html>;
+  return <html lang="en"><body>{children}</body></html>;
 }
